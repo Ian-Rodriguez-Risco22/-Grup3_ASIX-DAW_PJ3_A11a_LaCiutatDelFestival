@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Allotjaments - La Ciutat Del Festival</title>
+
+    <link rel="icon" type="image/png" href="../img/favicon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/estils_globals.css">
+    <link rel="stylesheet" href="../css/hotels.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="../index.html" class="brand" aria-label="Inici">
+            <img src="../img/UnixKings365_Logo.png" alt="Logo de la empresa" class="brand-logo">
+        </a>
+
+        <div class="menu-acordeon">
+            <input type="checkbox" id="toggle-menu" class="menu-checkbox">
+
+            <label for="toggle-menu" class="menu-boton" aria-label="Obrir menú">
+                <span class="linea"></span>
+                <span class="linea"></span>
+                <span class="linea"></span>
+            </label>
+
+            <nav aria-label="Navegació principal" class="menu-desplegable">
+                <ul class="nav-list">
+                    <li><a href="../index.html">Inici</a></li>
+                    <li><a href="monuments.html">Patrimonio</a></li>
+                    <li><a href="restaurants.html">Gastronomia</a></li>
+                    <li><a href="hotels.html">Allotjament</a></li>
+                    <li><a href="mapa_transport.html">Transport</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- CARRUSEL BOOTSTRAP -->
+    <section class="hotel-carousel">
+
+        <div id="carouselHotels" class="carousel slide carousel-fade"
+             data-bs-ride="carousel">
+
+            <div class="carousel-indicators">
+
+                <button type="button" data-bs-target="#carouselHotels"
+                    data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Imatge 1"></button>
+
+                <button type="button" data-bs-target="#carouselHotels"
+                    data-bs-slide-to="1" aria-label="Imatge 2"></button>
+
+                <button type="button" data-bs-target="#carouselHotels"
+                    data-bs-slide-to="2" aria-label="Imatge 3"></button>
+
+            </div>
+
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="../img/hotel1.avif"
+                        class="d-block w-100" alt="Hotel amb piscina">
+                    <div class="carousel-caption">
+                        <h2>Troba el teu allotjament ideal</h2>
+                        <p>Descansa i gaudeix del festival.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="../img/hotel2.avif"
+                        class="d-block w-100" alt="Exterior d'un hotel">
+                    <div class="carousel-caption">
+                        <h2>Comoditat i qualitat</h2>
+                        <p>Allotjaments per a tots els pressupostos.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="../img/hotel3.avif"
+                        class="d-block w-100" alt="Habitació d'hotel">
+                    <div class="carousel-caption">
+                        <h2>Gaudeix de la teva estada</h2>
+                        <p>Descobreix on allotjar-te durant el festival.</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <button class="carousel-control-prev" type="button"
+                data-bs-target="#carouselHotels" data-bs-slide="prev">
+
+                <span class="carousel-control-prev-icon"
+                    aria-hidden="true"></span>
+
+                <span class="visually-hidden">Anterior</span>
+
+            </button>
+
+
+            <button class="carousel-control-next" type="button"
+                data-bs-target="#carouselHotels" data-bs-slide="next">
+
+                <span class="carousel-control-next-icon"
+                    aria-hidden="true"></span>
+
+                <span class="visually-hidden">Següent</span>
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <main class="main-container">
+
+        <section class="seccions hotels-section">
+
+            <div class="section-header">
+                <h2>Allotjaments a Sant Andreu de la Barca</h2>
+                <p>
+                    Descobreix diferents opcions on dormir durant
+                    els dies del festival.
+                </p>
+            </div>
+
+
+            <div class="hotels-layout">
+
+
+                <!-- SIDEBAR DE FILTRES -->
+                <aside class="hotels-sidebar">
+
+                    <h2>Filtres</h2>
+
+                    <div class="hotel-filter-group">
+
+                        <h3>Preu per nit</h3>
+
+                        <label>
+                            <input type="checkbox">
+                            Menys de 50 €
+                        </label>
+
+                        <label>
+                            <input type="checkbox">
+                            50 € - 100 €
+                        </label>
+
+                        <label>
+                            <input type="checkbox">
+                            100 € - 150 €
+                        </label>
+
+                        <label>
+                            <input type="checkbox">
+                            Més de 150 €
+                        </label>
+
+                    </div>
+
+
+                    <div class="hotel-filter-group">
+
+                        <h3>Estrelles</h3>
+
+                        <label>
+                            <input type="checkbox">
+                            5 estrelles
+                        </label>
+
+                        <label>
+                            <input type="checkbox">
+                            4 estrelles
+                        </label>
+
+                        <label>
+                            <input type="checkbox">
+                            3 estrelles
+                        </label>
+
+                        <label>
+                            <input type="checkbox">
+                            2 estrelles
+                        </label>
+
+                    </div>
+                    <a href="https://www.trivago.es/es/lm/hoteles-san-andr%C3%A9s-de-la-barca-espa%C3%B1a?search=200-83065;dr-20261218-20261220;drs-40"
+                            class="hotel-button" target="_blank">
+                            Consultar més hotels
+                    </a>
+
+                </aside>
+
+                <div class="hotels-list">
+
+
+                    <!-- HOTEL 1 -->
+                    <article class="hotel-card">
+
+                        <img src="../img/hotel1.avif"
+                            alt="Exterior de l'hotel ibis budget">
+
+                        <div class="hotel-info">
+
+                            <h3>Ibis budget Barcelona Sant Andreu de la Barca</h3>
+
+                            <p class="hotel-stars">★★☆☆☆</p>
+
+                            <p class="hotel-location">
+                                Sant Andreu de la Barca
+                            </p>
+
+                            <p>
+                                Hotel econòmic amb habitacions funcionals.
+                                Una opció pràctica per descansar durant
+                                els dies del festival.
+                            </p>
+
+                            <div class="hotel-footer">
+
+                                <span class="hotel-price">
+                                    Des de 56 € / nit
+                                </span>
+
+                                <a href="https://hotel.check24.es/search/San%20Andr%C3%A9s%20de%20la%20Barca-280903/2026-12-18/2026-12-20/%5BA%7CA%5D/?hotel_ad_ids=5163979&devicetype=desktop&wpset=trivago_hotel_es&vt_id2=5163979%7C134.96%7C2026-12-18%7C2026-12-20%7C176%7C1%7C2%7C0%7C8e764edd-320d-3e98-b636-d02204bb1b3d&promotionType=trivago"
+                                   class="hotel-button" target="_blank">
+                                    Consultar hotel
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- HOTEL 2 -->
+                    <article class="hotel-card">
+
+                        <img src="../img/hotel2.avif"
+                            alt="Exterior d'un hotel modern">
+
+                        <div class="hotel-info">
+
+                            <h3>Catalonia Bristol</h3>
+
+                            <p class="hotel-stars">★★★☆☆</p>
+
+                            <p class="hotel-location">
+                                Sant Andreu de la Barca
+                            </p>
+
+                            <p>
+                                Hotel amb habitacions confortables,
+                                instal·lacions modernes i serveis per
+                                gaudir d'una estada agradable.
+                            </p>
+
+                            <div class="hotel-footer">
+
+                                <span class="hotel-price">
+                                    Des de 80 € / nit
+                                </span>
+
+                                <a href="https://www.hrs.com/es/detail?hn=73152&location=%2522832&startDateDay=18&startDateMonth=12&startDateYear=2026&endDateDay=20&endDateMonth=12&endDateYear=2026&currency=EUR&rooms=1&numberOfAdults%5B0%5D=2&type%5B0%5D=DOUBLEROOM&includeVisitorTax=true&customerid=1036864999&utm_id=mettriv9&utm_term=met_es_73152&utm_campaign=met_es_Desktop_MS-14363_Trivago_ES_Web&utm_medium=meta&utm_source=trivago&extcmp=bcf26847-861f-387c-997d-cf5a5a33ffe9"
+                                   class="hotel-button" target="_blank">
+                                    Consultar hotel
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- HOTEL 3 -->
+                    <article class="hotel-card">
+
+                        <img src="../img/hotel3.avif"
+                            alt="Allotjament natural">
+
+                        <div class="hotel-info">
+
+                            <h3>AS Porta de Barcelona</h3>
+
+                            <p class="hotel-stars">★★★★★</p>
+
+                            <p class="hotel-location">
+                                Entorns de Sant Andreu de la Barca
+                            </p>
+
+                            <p>
+                                Allotjament natural per a aquells que
+                                prefereixen un ambient tranquil i
+                                allunyar-se de la zona urbana.
+                            </p>
+
+                            <div class="hotel-footer">
+
+                                <span class="hotel-price">
+                                    Des de 114 € / nit
+                                </span>
+
+                                <a href="https://www.booking.com/searchresults.es.html?aid=340290&label=metatrivago-hotel-12904_xqdz-7d2074_los-2_nrm-1_gstadt-2_gstkid-0_curr-eur_lang-es_mcid-33_ppt-Tag_g-_dev-dsk_losb-2_bw-0_bwb-0_pg-0_dd-0_gsb-2_tstar-0_trat-0_tprc-0_tamnt-0_cod-1797594908_trvref-86e25bb8-9ba3-39e9-a8af-ab885a6165a9&utm_medium=meta&trv_curr=EUR&no_rooms=1&trv_dp=50&utm_content=los-2_nrm-1_gstadt-2_gstkid-0_curr-eur_lang-es_mcid-33_ppt-Tag_g-_dev-dsk_losb-2_bw-0_bwb-0_pg-0_dd-0_gsb-2_tstar-0_trat-0_tprc-0_tamnt-0_cod-1797594908_trvref-86e25bb8-9ba3-39e9-a8af-ab885a6165a9&utm_campaign=es&utm_term=hotel-12904&utm_source=metatrivago&group_adults=2&group_children=0&redirected=1&city=-376937&highlighted_hotels=12904&hlrd=with_dates&source=hotel&selected_currency=EUR&checkin=2026-12-18&checkout=2026-12-20&keep_landing=1&sid=7618de703172dc9ed6d18c21d8b9f09f"
+                                   class="hotel-button" target="_blank">
+                                    Consultar hotel
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+            <p class="hotel-disclaimer">
+                Els preus tenen caràcter orientatiu i temporal, i estan subjectes a possibles variacions.
+            </p>
+
+        </section>
+
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

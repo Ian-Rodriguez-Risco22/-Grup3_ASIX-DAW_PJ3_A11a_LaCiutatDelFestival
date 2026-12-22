@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Ciutat Del Festival</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="stylesheet" href="css/estils_globals.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <!-- Navbar blanca y fija con logo enlazado a inicio y menú desplegable solo con CSS -->
+    <header class="navbar">
+        <a href="index.html" class="brand" aria-label="Inici">
+            <img src="img/UnixKings365_Logo.png" alt="Logo de la empresa" class="brand-logo">
+        </a>
+
+        <div class="menu-acordeon">
+            <input type="checkbox" id="toggle-menu" class="menu-checkbox">
+            <label for="toggle-menu" class="menu-boton" aria-label="Obrir menú">
+                <span class="linea"></span>
+                <span class="linea"></span>
+                <span class="linea"></span>
+            </label>
+
+            <nav aria-label="Navegació principal" class="menu-desplegable">
+                <ul class="nav-list">
+                    <li><a href="index.html">Inici</a></li>
+                    <li><a href="html/monuments.html">Patrimonio</a></li>
+                    <li><a href="html/restaurants.html">Gastronomia</a></li>
+                    <li><a href="html/hotels.html">Alojamiento</a></li>
+                    <li><a href="html/mapa_transport.html">Logistica</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Gran imatge de capçalera (100% ample) amb text centrat en Flexbox -->
+    <section class="hero" aria-label="Benvinguda">
+        <div class="hero-content">
+            <h1 class="hero-title"><strong>Benvinguts a La Ciutat Del Festival</strong></h1>
+            <p class="hero-subtitle">Música en directe, cultura urbana i experiències úniques al cor de la ciutat.</p>
+        </div>
+    </section>
+
+    <main class="main-container">
+
+        <!-- Quadrícula de 4 cards cap a les subpàgines -->
+        <section class="seccions" aria-labelledby="titol-seccions">
+            <div class="section-header">
+                <h2 id="titol-seccions">Descobreix les 4 seccions</h2>
+                <p>Un resum del que trobaràs a cada apartat del festival.</p>
+            </div>
+
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <article class="card">
+                    <a href="html/hotels.html" class="card-img-link" aria-label="Anar a Hotels">
+                        <img src="img/hotel1.avif" alt="Escenari principal del festival amb llums">
+                    </a>
+                    <div class="card-body">
+                        <h3>Hotels</h3>
+                        <p>Descobreix les diferents opcions d'allotjament disponibles durant el festival.</p>
+                        <a href="html/hotels.html" class="btn">Veure hotels</a>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="card">
+                    <a href="html/mapa_transport.html" class="card-img-link" aria-label="Anar a Entrades">
+                        <img src="img/Bus.jpg" alt="Públic gaudint d'un concert">
+                    </a>
+                    <div class="card-body">
+                        <h3>Transport</h3>
+                        <p>Descobreix les opcions de transport per arribar al festival.</p>
+                        <a href="html/mapa_transport.html" class="btn">Veure transport</a>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="card">
+                    <a href="html/monuments.html" class="card-img-link" aria-label="Anar a Monuments">
+                        <img src="img/monument1.jpg" alt="Espai exterior a l'aire lliure">
+                    </a>
+                    <div class="card-body">
+                        <h3>Monuments</h3>
+                        <p>Descobreix els monuments més destacables de la ciutat.</p>
+                        <a href="html/monuments.html" class="btn">Veure monuments</a>
+                    </div>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="card">
+                    <a href="html/restaurants.html" class="card-img-link" aria-label="Anar a Contacte">
+                        <img src="img/restaurant5.jpg" alt="Ambient nocturn del festival">
+                    </a>
+                    <div class="card-body">
+                        <h3>Restaurants</h3>
+                        <p>Descobreix els millors restaurants de la ciutat per gaudir de la gastronomia local durant el festival.</p>
+                        <a href="html/restaurants.html" class="btn">Veure restaurants</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Vídeo promocional incrustat des de YouTube -->
+        <section class="video-section" aria-labelledby="titol-video">
+            <div class="section-header">
+                <h2 id="titol-video">Vídeo promocional</h2>
+                <p>Gaudeix d'un avançament del que t'espera al festival amb aquest vídeo promocional.</p>
+                <video controls>
+                    <source src="img/promocional.mp4" type="video/mp4">
+                    El teu navegador no suporta la reproducció de vídeos.
+                </video>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

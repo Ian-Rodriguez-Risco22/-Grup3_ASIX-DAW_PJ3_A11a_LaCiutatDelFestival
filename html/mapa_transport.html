@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transport - Sant Andreu de la Barca</title>
+    <link rel="stylesheet" href="../css/estils_globals.css">
+    <link rel="icon" type="image/png" href="../img/favicon.png">
+</head>
+<body>
+
+    <!-- Menu principal -->
+    <header class="navbar">
+        <a href="../index.html" class="brand" aria-label="Inici">
+            <img src="../img/UnixKings365_Logo.png" alt="Logo de l'empresa" class="brand-logo">
+        </a>
+
+        <div class="menu-acordeon">
+            <input type="checkbox" id="toggle-menu" class="menu-checkbox">
+
+            <label for="toggle-menu" class="menu-boton" aria-label="Obrir menú">
+                <span class="linea"></span>
+                <span class="linea"></span>
+                <span class="linea"></span>
+            </label>
+
+            <nav aria-label="Navegació principal" class="menu-desplegable">
+                <ul class="nav-list">
+                    <li><a href="../index.html">Inici</a></li>
+                    <li><a href="monuments.html">Patrimoni</a></li>
+                    <li><a href="restaurants.html">Restaurants</a></li>
+                    <li><a href="hotels.html">Hotels</a></li>
+                    <li><a href="mapa_transport.html">Transport</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Cabecera -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Com arribar a Sant Andreu de la Barca</h1>
+            <p class="hero-subtitle">
+                Consulta les connexions de transport públic, el mapa interactiu
+                i els horaris de bus per moure't pel municipi.
+            </p>
+        </div>
+    </section>
+
+    <main class="main-container">
+
+        <section id="com-arribar" class="monuments-section">
+
+            <div class="section-header">
+                <h2>Mapa i horaris de transport</h2>
+                <p>
+                    Pots arribar-hi fàcilment amb Ferrocarrils de la Generalitat (FGC),
+                    autobús interurbà o vehicle privat per l'autovia A-2.
+                </p>
+            </div>
+
+            <!-- Layout 50/50 en ordinador i apilat en mòbil -->
+            <div>
+                
+                <!-- Esquerra (50%): Mapa de Google -->
+                <div>
+                    <iframe
+                        src="https://maps.google.com/maps?q=Sant%20Andreu%20de%20la%20Barca&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                        width="50%"
+                        height="100%"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Mapa de Sant Andreu de la Barca">
+                    </iframe>
+                </div>
+                    
+                <div>
+                    <h3>Rutes TMB / Transport públic</h3>
+                    <p><strong>FGC:</strong> Línies S4, S8, R5 i R6 des de Pl. Espanya.</p>
+                    <p><strong>Metro (TMB):</strong> L1 o L3 fins a Pl. Espanya.</p>
+                    <p><strong>Bus:</strong> e8 / L64 des de Barcelona i N51 (nocturn).</p>
+                    <p><strong>Renfe:</strong> R4 fins a Martorell + enllaç FGC.</p>
+                </div>
+
+                <h3>Horaris de bus</h3>
+                <!-- Scroll horitzontal en mòbil -->
+                <div>
+                    <table border="1" cellpadding="8" cellspacing="0">
+                        <thead>
+                            <tr>
+                                <th>Línia</th>
+                                <th>Recorregut</th>
+                                <th>Horari</th>
+                                <th>Freqüència</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>L1 (Urbà)</td>
+                                <td>Estació FGC - El Palau</td>
+                                <td>06:30 - 22:00</td>
+                                <td>Cada 30 min</td>
+                            </tr>
+                            <tr>
+                                <td>L2 (Urbà)</td>
+                                <td>Can Salvi - Centre</td>
+                                <td>07:00 - 21:30</td>
+                                <td>Cada 45 min</td>
+                            </tr>
+                            <tr>
+                                <td>e8 / L64</td>
+                                <td>Barcelona - Martorell</td>
+                                <td>05:45 - 23:15</td>
+                                <td>Cada 20 min</td>
+                            </tr>
+                            <tr>
+                                <td>N51 (NitBus)</td>
+                                <td>Barcelona - Esparreguera</td>
+                                <td>23:30 - 05:00</td>
+                                <td>Cada 60 min</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div>
+                    <h3>Telèfons d'interès</h3>
+                    <p><strong>Informació FGC:</strong> 932 051 515</p>
+                    <p><strong>Taxi Sant Andreu:</strong> 936 530 101</p>
+                    <p><strong>Policia Local:</strong>112</p>
+                    <p><strong>Emergències:</strong> 112</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Botó fix visible només en mòbil (fins a 768px) -->
+
+    <a href="https://www.tmb.cat/ca/barcelona/vull-anar" 
+    style="position: fixed; bottom: 30px; right: 30px; background: #584298; color: white; padding: 25px 25px; text-decoration: none; border-radius: 500px; font-weight: bold;">COM ARRIBA</a>
+
+</body>
+</html>
